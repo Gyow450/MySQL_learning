@@ -1,0 +1,8 @@
+-- Active: 1769137012280@@127.0.0.1@3306
+-- 创建并选中数据库
+CREATE TABLE department(
+  dept_id INT AUTO_INCREMENT PRIMARY KEY,
+  dept VARCHAR(30) NOT NULL
+);
+
+ALTER
